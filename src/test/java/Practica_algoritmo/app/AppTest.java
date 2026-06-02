@@ -14,6 +14,17 @@ public class AppTest {
      */
     @Test
     public void shouldAnswerWithTrue() {
-        assertTrue(true);
+        int[] numeros = {1, 2, 3};
+        assertTrue(AnalizadorNumeros.esCreciente(numeros));
+
+        //int[] numeros = {1, 2, 3};
+        //vacio = 0 elementos
+        //int[] numeros = new int[0];
+
+
+
+        //boolean resultado = AnalizadorNumeros.esCreciente(null);
+        boolean resultado = AnalizadorNumeros.esCreciente(numeros);
+
     }
 }
