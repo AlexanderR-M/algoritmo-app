@@ -9,13 +9,14 @@
 name: Java CI with Maven
 
 on:
+  workflow_dispatch: 
   push:
     branches: [ "main" ]
   pull_request:
     branches: [ "main" ]
 
 jobs:
-  build:
+  build-test:
 
     runs-on: ubuntu-latest
 
